@@ -1,4 +1,4 @@
-FROM seffeng/alpine:3.24
+FROM seffeng/alpine:3.25
 
 LABEL author="zxf <seffeng@live.com>"
 

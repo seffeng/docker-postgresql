@@ -2,13 +2,13 @@
 
 ## 版本
 
-* [17 , latest](https://github.com/seffeng/docker-postgresql/tree/17.x)
+* [19.x](https://github.com/seffeng/docker-postgresql/tree/19.x)
 
 ## 环境
 
 ```
-alpine: ^3.24
-postgresql: ^17.0
+alpine: ^3.25
+postgresql: ^19.0
 ```
 
 ## 常用命令：
