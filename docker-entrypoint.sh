@@ -16,6 +16,10 @@ init_database_dir() {
         mv ${BASE_DIR}/data/postgresql/pg_hba.conf ${BASE_DIR}/config/postgresql/pg_hba.conf
         ln -s ${BASE_DIR}/config/postgresql/pg_hba.conf ${BASE_DIR}/data/postgresql/pg_hba.conf
     fi
+    if [ -f ${BASE_DIR}/data/postgresql/pg_hosts.conf ] && [ ! -f ${BASE_DIR}/config/postgresql/pg_hosts.conf ]; then
+        mv ${BASE_DIR}/data/postgresql/pg_hosts.conf ${BASE_DIR}/config/postgresql/pg_hosts.conf
+        ln -s ${BASE_DIR}/config/postgresql/pg_hosts.conf ${BASE_DIR}/data/postgresql/pg_hosts.conf
+    fi
     if [ -f ${BASE_DIR}/data/postgresql/pg_ident.conf ] && [ ! -f ${BASE_DIR}/config/postgresql/pg_ident.conf ]; then
         mv ${BASE_DIR}/data/postgresql/pg_ident.conf ${BASE_DIR}/config/postgresql/pg_ident.conf
         ln -s ${BASE_DIR}/config/postgresql/pg_ident.conf ${BASE_DIR}/data/postgresql/pg_ident.conf
