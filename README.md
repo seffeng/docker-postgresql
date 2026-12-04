@@ -2,7 +2,8 @@
 
 ## 版本
 
-* [17 , 17.12 , latest](https://github.com/seffeng/docker-postgresql/tree/17.x)
+* [19 , 19.0 , latest](https://github.com/seffeng/docker-postgresql/tree/19.x)
+* [17 , 17.12](https://github.com/seffeng/docker-postgresql/tree/17.x)
 
 ## 常用命令：
 ```sh
@@ -78,3 +79,7 @@ $ docker network create network-01
 ## 运行容器增加 --network network-01 --network-alias [name-net-alias]
 $ docker run --name postgresql-alias1 --network network-01 --network-alias postgresql-alias1 -id -p 5432:5432 -v /opt/websrv/data/postgresql:/opt/websrv/data/postgresql -v /opt/websrv/tmp/postgresql:/opt/websrv/tmp -v /opt/websrv/logs/postgresql:/opt/websrv/logs seffeng/postgresql
 ```
+
+##### 维护周期
+
+* [官网](https://www.postgresql.org/support/versioning/)
