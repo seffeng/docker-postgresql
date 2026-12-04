@@ -7,7 +7,7 @@ ENV BASE_DIR="/opt/websrv"
 ENV CONFIG_DIR="${BASE_DIR}/config/postgresql"\
  INSTALL_DIR="${BASE_DIR}/program/postgresql"\
  PGDATA="${BASE_DIR}/data/postgresql"\
- EXTEND="postgresql17"
+ EXTEND="postgresql19"
 
 WORKDIR /tmp
 COPY    docker-entrypoint.sh /usr/local/bin/
